@@ -1,0 +1,69 @@
+<svg width="800" height="178" viewBox="0 0 800 178" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mohamed Sameen — Full-Stack, ERP, and Applied AI Systems (mhdbuilds.ai)">
+  <title>Mohamed Sameen — mhdbuilds.ai</title>
+  <style>
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      fill: #57606a;
+    }
+    .meta-strong {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      fill: #1f2328;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      fill: #111827;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      font-weight: 400;
+      letter-spacing: -0.005em;
+      fill: #4b5563;
+    }
+  </style>
+
+  <!-- Top editorial hairline -->
+  <line x1="0" y1="6" x2="800" y2="6" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Top index metadata -->
+  <text x="0" y="32">
+    <tspan class="meta-strong">NULLERROR-404</tspan>
+    <tspan class="meta"> / MHDBUILDS.AI</tspan>
+  </text>
+  <text x="800" y="32" text-anchor="end" class="meta">CHENNAI, IN · FULL-STACK · ERP · AI</text>
+
+  <!-- Primary wordmark -->
+  <text x="0" y="99" class="title">Mohamed Sameen</text>
+
+  <!-- Grounded positioning line -->
+  <text x="0" y="135" class="subtitle">Engineering student building custom ERPs, web platforms, and applied AI tools.</text>
+
+  <!-- Modular systems grid emblem (74x74, right-aligned to 800) -->
+  <g transform="translate(726, 56)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="21" height="21" rx="2" fill="#f3f4f6" stroke="#d0d7de" stroke-width="1" />
+    <rect x="26.5" y="0" width="21" height="21" rx="2" fill="none" stroke="#d8dee4" stroke-width="1" />
+    <rect x="53" y="0" width="21" height="21" rx="2" fill="#c2410c" />
+    <!-- Row 2 -->
+    <rect x="0" y="26.5" width="21" height="21" rx="2" fill="none" stroke="#d8dee4" stroke-width="1" />
+    <rect x="26.5" y="26.5" width="21" height="21" rx="2" fill="#e5e7eb" stroke="#d0d7de" stroke-width="1" />
+    <rect x="53" y="26.5" width="21" height="21" rx="2" fill="#f3f4f6" stroke="#d0d7de" stroke-width="1" />
+    <!-- Row 3 -->
+    <rect x="0" y="53" width="21" height="21" rx="2" fill="#e5e7eb" stroke="#d0d7de" stroke-width="1" />
+    <rect x="26.5" y="53" width="21" height="21" rx="2" fill="#f3f4f6" stroke="#d0d7de" stroke-width="1" />
+    <rect x="53" y="53" width="21" height="21" rx="2" fill="none" stroke="#d8dee4" stroke-width="1" />
+  </g>
+
+  <!-- Bottom hairline with architectural anchor mark -->
+  <line x1="0" y1="168" x2="800" y2="168" stroke="#d0d7de" stroke-width="1" />
+  <rect x="0" y="167" width="56" height="2" fill="#c2410c" />
+</svg>
