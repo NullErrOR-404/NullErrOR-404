@@ -12,24 +12,13 @@ I'm **Mohamed Sameen**, an engineering student in Chennai building custom softwa
 
 ### What I Build
 
-<table>
-  <tr>
-    <td width="32" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-erp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-erp-light.svg" /><img src="./assets/icons/build-erp-dark.svg" width="16" height="16" alt="" /></picture></td>
-    <td><strong>Operational Systems &amp; ERPs</strong> — End-to-end POS, KDS, inventory, billing, booking, and role-based workflows engineered for daily reliability.</td>
-  </tr>
-  <tr>
-    <td width="32" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-web-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-web-light.svg" /><img src="./assets/icons/build-web-dark.svg" width="16" height="16" alt="" /></picture></td>
-    <td><strong>Full-Stack Web Platforms</strong> — Type-safe APIs, strict module boundaries, and fast, accessible interfaces across desktop and mobile.</td>
-  </tr>
-  <tr>
-    <td width="32" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-ai-light.svg" /><img src="./assets/icons/build-ai-dark.svg" width="16" height="16" alt="" /></picture></td>
-    <td><strong>Applied AI &amp; Agentic Workflows</strong> — Multi-agent harnesses, structured context retrieval, evaluation loops, and document/vision OCR pipelines.</td>
-  </tr>
-  <tr>
-    <td width="32" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-edge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-edge-light.svg" /><img src="./assets/icons/build-edge-dark.svg" width="16" height="16" alt="" /></picture></td>
-    <td><strong>Edge &amp; Production Delivery</strong> — Declarative CI/CD, containerized services, and low-latency edge deployments on Cloudflare Workers.</td>
-  </tr>
-</table>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-erp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-erp-light.svg" /><img src="./assets/icons/build-erp-dark.svg" width="16" height="16" alt="" align="absmiddle" /></picture>&nbsp;&nbsp;<strong>Operational Systems &amp; ERPs</strong> — End-to-end POS, KDS, inventory, billing, booking, and role-based workflows engineered for daily reliability.</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-web-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-web-light.svg" /><img src="./assets/icons/build-web-dark.svg" width="16" height="16" alt="" align="absmiddle" /></picture>&nbsp;&nbsp;<strong>Full-Stack Web Platforms</strong> — Type-safe APIs, strict module boundaries, and fast, accessible interfaces across desktop and mobile.</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-ai-light.svg" /><img src="./assets/icons/build-ai-dark.svg" width="16" height="16" alt="" align="absmiddle" /></picture>&nbsp;&nbsp;<strong>Applied AI &amp; Agentic Workflows</strong> — Multi-agent harnesses, structured context retrieval, evaluation loops, and document/vision OCR pipelines.</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/build-edge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/build-edge-light.svg" /><img src="./assets/icons/build-edge-dark.svg" width="16" height="16" alt="" align="absmiddle" /></picture>&nbsp;&nbsp;<strong>Edge &amp; Production Delivery</strong> — Declarative CI/CD, containerized services, and low-latency edge deployments on Cloudflare Workers.</p>
 
 <br />
 
