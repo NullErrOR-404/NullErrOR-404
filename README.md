@@ -36,11 +36,11 @@ I'm **Mohamed Sameen**, an engineering student in Chennai building custom softwa
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-linkedin-light.svg" /><img src="./assets/icons/contact-linkedin-dark.svg" width="14" height="14" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://www.linkedin.com/in/mhdsameen/">LinkedIn</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-email-light.svg" /><img src="./assets/icons/contact-email-dark.svg" width="14" height="14" alt="" align="absmiddle" /></picture>&nbsp;<a href="mailto:mhdscales@gmail.com">Email</a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-email-light.svg" /><img src="./assets/icons/contact-email-dark.svg" width="14" height="14" alt="" align="absmiddle" /></picture>&nbsp;<a href="mailto:contact@mhdbuilds.in">Email</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-instagram-light.svg" /><img src="./assets/icons/contact-instagram-dark.svg" width="14" height="14" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://www.instagram.com/mhdbuilds.in">Instagram</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-whatsapp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-whatsapp-light.svg" /><img src="./assets/icons/contact-whatsapp-dark.svg" width="14" height="14" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://wa.me/919384180516">WhatsApp</a>
 </p>
 
-<sub>Open to engineering roles, internships, and select builds&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:mhdscales@gmail.com">mhdscales@gmail.com</a></sub>
+<sub>Open to engineering roles, internships, and select builds&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:contact@mhdbuilds.in">contact@mhdbuilds.in</a></sub>
