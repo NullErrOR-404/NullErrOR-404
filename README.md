@@ -6,7 +6,7 @@
 
 <br />
 
-I'm **Mohamed Sameen**, an engineering student in Chennai building custom software, operational ERPs, and applied AI systems under **[mhdbuilds.in](https://mhdbuilds.in/)**. I focus on clean architecture, explicit contracts, and calm, durable interfaces — software that runs quietly and holds up in production.
+I'm **Mohamed Sameen**, an engineering student in Chennai &amp; Nagercoil, Tamil Nadu building custom software, operational ERPs, and applied AI systems under **[mhdbuilds.in](https://mhdbuilds.in/)**. I focus on clean architecture, explicit contracts, and calm, durable interfaces — software that runs quietly and holds up in production.
 
 <br />
 
@@ -46,4 +46,4 @@ I'm **Mohamed Sameen**, an engineering student in Chennai building custom softwa
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-whatsapp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-whatsapp-light.svg" /><img src="./assets/icons/contact-whatsapp-dark.svg" width="15" height="15" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://wa.me/919384180516">WhatsApp</a>
 </p>
 
-<sub>Open to engineering roles, internships, and select builds&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:contact@mhdbuilds.in">contact@mhdbuilds.in</a></sub>
+<sub>Open to engineering roles, internships, and select builds&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mhdbuilds.in/hire">Hire</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mhdbuilds.in/projects/clients">Client Work</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mhdbuilds.in/guides">Guides</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:contact@mhdbuilds.in">contact@mhdbuilds.in</a></sub>
