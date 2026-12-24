@@ -37,7 +37,7 @@ I'm **Mohamed Sameen**, an engineering student in Chennai &amp; Nagercoil, Tamil
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-portfolio-light.svg" /><img src="./assets/icons/contact-portfolio-dark.svg" width="15" height="15" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://mhdbuilds.in/">mhdbuilds.in</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-linkedin-light.svg" /><img src="./assets/icons/contact-linkedin-dark.svg" width="15" height="15" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://www.linkedin.com/in/mhdsameen/">LinkedIn</a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-linkedin-light.svg" /><img src="./assets/icons/contact-linkedin-dark.svg" width="15" height="15" alt="" align="absmiddle" /></picture>&nbsp;<a href="https://www.linkedin.com/in/mhdbuilds/">LinkedIn</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/contact-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/contact-email-light.svg" /><img src="./assets/icons/contact-email-dark.svg" width="15" height="15" alt="" align="absmiddle" /></picture>&nbsp;<a href="mailto:contact@mhdbuilds.in">Email</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
